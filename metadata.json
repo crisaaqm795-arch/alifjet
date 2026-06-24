@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Alif Jet Digital Printing Co.",
+  "description": "Landing page and online brochure for Alif Jet Digital Printing Co. in hargeisa gar ahan togdheer",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
